@@ -133,3 +133,7 @@ exclude:
   # jekyll-optional-front-matter published it at /blog/Project-README.html.
   # Excluding it means it can never be published again.
   - README.md
+  # LLM voice/style reference and agent instructions. Same front-matter issue
+  # as README.md, and none of it belongs on the public site.
+  - AGENTS.md
+  - voice
